@@ -1,0 +1,215 @@
+/* ==========================================================================
+   SMARTSENSE AI — INDUSTRIAL PREDICTIVE MAINTENANCE DESIGN SYSTEM
+   Theme: Professional Enterprise Light Theme (Manrope + Inter + JetBrains Mono)
+   ========================================================================== */
+
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8FAFC;
+  --bg-tertiary: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #F8FAFC;
+  --cyan-electric: #0284C7;
+  --cyan-accent: #00A3C4;
+  --blue-bright: #2563EB;
+  --violet-ai: #7C3AED;
+  --green-healthy: #16A34A;
+  --amber-warning: #D97706;
+  --red-critical: #DC2626;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --border-light: #E2E8F0;
+  --border-card: #E2E8F0;
+  --border-glow: rgba(2, 132, 199, 0.25);
+  --shadow-subtle: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+  --shadow-elevated: 0 20px 35px -5px rgba(15, 23, 42, 0.08), 0 8px 16px -4px rgba(15, 23, 42, 0.04);
+}
+
+/* Custom Selection */
+::selection {
+  background: rgba(2, 132, 199, 0.15);
+  color: #0369A1;
+}
+
+/* Smooth Scrolling & Custom Scrollbar */
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Top Scroll Reading Progress Bar */
+#scroll-progress-indicator {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #0284C7, #2563EB, #7C3AED);
+  z-index: 9999;
+  transition: width 0.1s ease-out;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.4);
+}
+
+/* Mouse Follower Glow in Light Mode */
+.mouse-glow {
+  background: radial-gradient(circle, rgba(2, 132, 199, 0.09) 0%, rgba(37, 99, 235, 0.04) 45%, transparent 70%);
+  transition: transform 0.1s ease-out;
+}
+
+/* Glassmorphism Classes for Light Theme */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow-subtle);
+}
+
+.glass-panel-glow {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  box-shadow: 0 15px 40px -5px rgba(2, 132, 199, 0.08), 0 8px 20px -4px rgba(15, 23, 42, 0.04);
+}
+
+/* Active Navigation Spy Link in Light Theme */
+.nav-link.active {
+  color: #0284C7 !important;
+  background: rgba(2, 132, 199, 0.08);
+  border: 1px solid rgba(2, 132, 199, 0.25);
+}
+
+/* Pipeline Step Active State */
+.active-pipeline-step {
+  border-color: #0284C7 !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 10px 25px -4px rgba(2, 132, 199, 0.18), 0 0 0 2px rgba(2, 132, 199, 0.2) !important;
+}
+.active-pipeline-step span:first-child {
+  color: #0284C7 !important;
+}
+
+/* Sensor Tab Active State */
+.active-sensor-btn {
+  border-color: #0284C7 !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 10px 25px -4px rgba(2, 132, 199, 0.15), 0 0 0 2px rgba(2, 132, 199, 0.15) !important;
+}
+
+/* Machine Heartbeat Animations */
+@keyframes machine-pulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.02);
+  }
+}
+
+.animate-machine-pulse {
+  animation: machine-pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Anomaly Active State Animations (Light Warning / Alert Pulse) */
+.anomaly-active-glow {
+  border-color: rgba(217, 119, 6, 0.5) !important;
+  box-shadow: 0 0 35px rgba(217, 119, 6, 0.18), 0 10px 30px -5px rgba(217, 119, 6, 0.12) !important;
+}
+
+.anomaly-alert-card {
+  background: #FFFBEB !important;
+  border-color: rgba(217, 119, 6, 0.4) !important;
+  box-shadow: 0 10px 30px -4px rgba(217, 119, 6, 0.15) !important;
+}
+
+/* Button Magnetic & Click Ripple Effects */
+.interactive-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.interactive-btn:active {
+  transform: scale(0.97);
+}
+
+/* Waveform Canvas Styling in Light Theme */
+.signal-card:hover canvas {
+  filter: drop-shadow(0 0 4px rgba(2, 132, 199, 0.4));
+}
+
+/* ==========================================================================
+   SCROLL REVEAL ANIMATIONS (COMPANY & PROFESSIONAL ENTERPRISE STYLE)
+   ========================================================================== */
+
+/* Base Reveal Animation Definition */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.reveal-left {
+  transform: translateX(-36px);
+}
+
+.reveal-on-scroll.reveal-right {
+  transform: translateX(36px);
+}
+
+.reveal-on-scroll.reveal-scale {
+  transform: scale(0.94);
+}
+
+/* When in Viewport */
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0) translateX(0) scale(1);
+}
+
+/* Stagger Delays for Grid Elements */
+.delay-100 { transition-delay: 100ms; }
+.delay-150 { transition-delay: 150ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-250 { transition-delay: 250ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-350 { transition-delay: 350ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+.delay-600 { transition-delay: 600ms; }
+
+/* Subtle Hover Lift for Corporate Cards */
+.card-hover-lift {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 35px -5px rgba(15, 23, 42, 0.08), 0 8px 16px -4px rgba(15, 23, 42, 0.04);
+}
+
+/* Responsive Grid Adjustments */
+@media (max-width: 640px) {
+  .hero-telemetry-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
