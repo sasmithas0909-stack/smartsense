@@ -197,14 +197,29 @@ html {
 .delay-500 { transition-delay: 500ms; }
 .delay-600 { transition-delay: 600ms; }
 
-/* Subtle Hover Lift for Corporate Cards */
-.card-hover-lift {
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+/* Floating Micro-Animations */
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
 }
 
-.card-hover-lift:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 35px -5px rgba(15, 23, 42, 0.08), 0 8px 16px -4px rgba(15, 23, 42, 0.04);
+.animate-float {
+  animation: float-subtle 4s ease-in-out infinite;
+}
+
+/* Subtle Gradient Glow Pulse on Hover */
+.glow-card-hover {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-card-hover:hover {
+  border-color: rgba(2, 132, 199, 0.4) !important;
+  box-shadow: 0 15px 30px -5px rgba(2, 132, 199, 0.12), 0 0 0 1px rgba(2, 132, 199, 0.15) !important;
 }
 
 /* Responsive Grid Adjustments */
@@ -213,3 +228,4 @@ html {
     grid-template-columns: 1fr 1fr;
   }
 }
+

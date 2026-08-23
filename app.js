@@ -43,6 +43,33 @@ document.addEventListener('DOMContentLoaded', () => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('is-revealed');
+
+            // Trigger number counter animations if element contains counters
+            const counters = entry.target.querySelectorAll('[data-count-to]');
+            counters.forEach((cnt) => {
+              const targetVal = parseFloat(cnt.getAttribute('data-count-to'));
+              const suffix = cnt.getAttribute('data-count-suffix') || '';
+              const prefix = cnt.getAttribute('data-count-prefix') || '';
+              const duration = 1200;
+              const startTime = performance.now();
+
+              function updateCount(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                // Ease out cubic
+                const easeOut = 1 - Math.pow(1 - progress, 3);
+                const currentVal = (targetVal * easeOut).toFixed(targetVal % 1 === 0 ? 0 : 1);
+                cnt.textContent = `${prefix}${currentVal}${suffix}`;
+
+                if (progress < 1) {
+                  requestAnimationFrame(updateCount);
+                } else {
+                  cnt.textContent = `${prefix}${targetVal}${suffix}`;
+                }
+              }
+              requestAnimationFrame(updateCount);
+            });
+
             // Unobserve once revealed for performance
             observer.unobserve(entry.target);
           }
@@ -50,8 +77,8 @@ document.addEventListener('DOMContentLoaded', () => {
       },
       {
         root: null,
-        rootMargin: '0px 0px -60px 0px',
-        threshold: 0.12
+        rootMargin: '0px 0px -50px 0px',
+        threshold: 0.1
       }
     );
 

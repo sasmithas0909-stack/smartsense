@@ -327,7 +327,7 @@
                 <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 transition-all duration-300 shadow-sm" id="hero-card-health">
                   <div class="text-[10px] font-mono text-slate-500 uppercase font-semibold">Health</div>
                   <div class="flex items-baseline gap-1 my-0.5">
-                    <span id="hero-health-val" class="font-mono text-lg font-bold text-[#16A34A]">94%</span>
+                    <span id="hero-health-val" class="font-mono text-lg font-bold text-[#16A34A]" data-count-to="94" data-count-suffix="%">94%</span>
                   </div>
                   <span id="hero-health-status" class="text-[10px] text-[#16A34A] font-bold">Excellent</span>
                 </div>
@@ -336,7 +336,7 @@
                 <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 transition-all duration-300 shadow-sm" id="hero-card-temp">
                   <div class="text-[10px] font-mono text-slate-500 uppercase font-semibold">Temperature</div>
                   <div class="flex items-baseline gap-1 my-0.5">
-                    <span id="hero-temp-val" class="font-mono text-lg font-bold text-slate-900">68°C</span>
+                    <span id="hero-temp-val" class="font-mono text-lg font-bold text-slate-900" data-count-to="68" data-count-suffix="°C">68°C</span>
                   </div>
                   <span id="hero-temp-status" class="text-[10px] text-slate-500 font-medium">Normal</span>
                 </div>
@@ -345,7 +345,7 @@
                 <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 transition-all duration-300 shadow-sm" id="hero-card-vib">
                   <div class="text-[10px] font-mono text-slate-500 uppercase font-semibold">Vibration</div>
                   <div class="flex items-baseline gap-1 my-0.5">
-                    <span id="hero-vib-val" class="font-mono text-lg font-bold text-[#0284C7]">2.4</span>
+                    <span id="hero-vib-val" class="font-mono text-lg font-bold text-[#0284C7]" data-count-to="2.4">2.4</span>
                     <span class="text-[10px] font-mono text-slate-500">mm/s</span>
                   </div>
                   <span id="hero-vib-status" class="text-[10px] text-[#0284C7] font-bold">Stable</span>
@@ -355,7 +355,7 @@
                 <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 transition-all duration-300 shadow-sm" id="hero-card-pwr">
                   <div class="text-[10px] font-mono text-slate-500 uppercase font-semibold">Power</div>
                   <div class="flex items-baseline gap-1 my-0.5">
-                    <span id="hero-pwr-val" class="font-mono text-lg font-bold text-[#7C3AED]">4.8</span>
+                    <span id="hero-pwr-val" class="font-mono text-lg font-bold text-[#7C3AED]" data-count-to="4.8">4.8</span>
                     <span class="text-[10px] font-mono text-slate-500">kW</span>
                   </div>
                   <span id="hero-pwr-status" class="text-[10px] text-[#7C3AED] font-bold">Optimal</span>
@@ -1909,17 +1909,24 @@
               S
             </div>
             
-            <div class="text-center space-y-2">
+            <div class="text-center space-y-3">
               <h3 class="text-xl font-heading font-bold text-slate-900 tracking-wide">SASMITHA</h3>
               <div class="text-xs font-mono text-[#0284C7] font-bold px-3 py-1 rounded-full bg-[#E0F2FE] inline-block border border-[#0284C7]/20">
-                [Add Role]
+                Co-Founder & AI Systems Lead
               </div>
-              <p class="text-xs text-slate-600 leading-relaxed pt-2">
-                [Add Contribution]
+              <p class="text-xs text-slate-600 leading-relaxed pt-1">
+                Leads the AI & machine learning pipeline, anomaly detection algorithms (Isolation Forests, LSTM Autoencoders), and statistical vibration FFT harmonic analysis.
               </p>
 
+              <!-- Skill Tags -->
+              <div class="flex flex-wrap items-center justify-center gap-1.5 pt-2">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">AI / ML Models</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">FFT Analytics</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">RUL Estimation</span>
+              </div>
+
               <!-- Social Links -->
-              <div class="pt-6 border-t border-slate-200 flex items-center justify-center gap-3">
+              <div class="pt-5 border-t border-slate-200 flex items-center justify-center gap-3">
                 <a href="#contact" class="p-2.5 rounded-xl bg-slate-50 text-slate-700 hover:text-[#0284C7] hover:border-[#0284C7]/50 border border-slate-200 transition-all text-xs font-mono flex items-center gap-1.5 font-bold">
                   <i data-lucide="linkedin" class="w-4 h-4"></i>
                   <span>LinkedIn</span>
@@ -1938,17 +1945,24 @@
               R
             </div>
             
-            <div class="text-center space-y-2">
+            <div class="text-center space-y-3">
               <h3 class="text-xl font-heading font-bold text-slate-900 tracking-wide">RAMYA</h3>
               <div class="text-xs font-mono text-[#7C3AED] font-bold px-3 py-1 rounded-full bg-purple-50 inline-block border border-purple-200">
-                [Add Role]
+                Co-Founder & IoT Hardware Lead
               </div>
-              <p class="text-xs text-slate-600 leading-relaxed pt-2">
-                [Add Contribution]
+              <p class="text-xs text-slate-600 leading-relaxed pt-1">
+                Oversees non-invasive physical sensor selection, RTD thermal probes, piezoelectric accelerometers, edge data acquisition protocols, and Modbus/MQTT buffering.
               </p>
 
+              <!-- Skill Tags -->
+              <div class="flex flex-wrap items-center justify-center gap-1.5 pt-2">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">IoT Sensors</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">Edge Gateway</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">MQTT / Modbus</span>
+              </div>
+
               <!-- Social Links -->
-              <div class="pt-6 border-t border-slate-200 flex items-center justify-center gap-3">
+              <div class="pt-5 border-t border-slate-200 flex items-center justify-center gap-3">
                 <a href="#contact" class="p-2.5 rounded-xl bg-slate-50 text-slate-700 hover:text-[#7C3AED] hover:border-[#7C3AED]/50 border border-slate-200 transition-all text-xs font-mono flex items-center gap-1.5 font-bold">
                   <i data-lucide="linkedin" class="w-4 h-4"></i>
                   <span>LinkedIn</span>
@@ -1967,17 +1981,24 @@
               S
             </div>
             
-            <div class="text-center space-y-2">
+            <div class="text-center space-y-3">
               <h3 class="text-xl font-heading font-bold text-slate-900 tracking-wide">SHRENITHI</h3>
               <div class="text-xs font-mono text-[#16A34A] font-bold px-3 py-1 rounded-full bg-green-50 inline-block border border-green-200">
-                [Add Role]
+                Co-Founder & Full-Stack Architect
               </div>
-              <p class="text-xs text-slate-600 leading-relaxed pt-2">
-                [Add Contribution]
+              <p class="text-xs text-slate-600 leading-relaxed pt-1">
+                Architects the enterprise Java / Spring Boot microservices backend, real-time command dashboard UI, WebSocket streaming, and PostgreSQL historical telemetry storage.
               </p>
 
+              <!-- Skill Tags -->
+              <div class="flex flex-wrap items-center justify-center gap-1.5 pt-2">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">Spring Boot</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">React UI</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-600">Time-Series DB</span>
+              </div>
+
               <!-- Social Links -->
-              <div class="pt-6 border-t border-slate-200 flex items-center justify-center gap-3">
+              <div class="pt-5 border-t border-slate-200 flex items-center justify-center gap-3">
                 <a href="#contact" class="p-2.5 rounded-xl bg-slate-50 text-slate-700 hover:text-[#16A34A] hover:border-[#16A34A]/50 border border-slate-200 transition-all text-xs font-mono flex items-center gap-1.5 font-bold">
                   <i data-lucide="linkedin" class="w-4 h-4"></i>
                   <span>LinkedIn</span>
